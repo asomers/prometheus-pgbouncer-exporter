@@ -6,4 +6,4 @@ RUN  apk add --update --no-cache postgresql-dev gcc musl-dev && \
      pip install -r /prometheus-pgbouncer-exporter/requirements.txt
 
 WORKDIR /prometheus-pgbouncer-exporter
-RUN python setup.py install
+RUN pip install .

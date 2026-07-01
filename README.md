@@ -151,10 +151,10 @@ pycodestyle --max-line-length=300 prometheus_pgbouncer_exporter/*.py
 
 **Release python package**:
 
-1. Update version in `setup.py`
+1. Update version in `pyproject.toml`
 2. Update `CHANGELOG.md`
 3. [Release new version on GitHub](https://github.com/spreaker/prometheus-pgbouncer-exporter/releases)
-4. Run `python3 setup.py sdist`
+4. Run `python3 -m build --sdist`
 5. Upload it with `twine upload dist/*`
 6. Upload the files to the Github release
 
